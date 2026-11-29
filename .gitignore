@@ -1,0 +1,25 @@
+# Local credentials and runtime data
+rclone.conf
+rclone_*.conf
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+.env
+.env.*
+*.pem
+*.key
+admin-token.txt
+settings.json
+*.log
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+build/
+dist/
+*.apk
+*.zip
+*.dmg
+*.app/
